@@ -1,0 +1,35 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Expo: Start (LAN)",
+      "type": "shell",
+      "command": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [".\\node_modules\\expo\\bin\\cli", "start", "--lan", "--clear", "--port", "8091"],
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Expo: Start (Tunnel)",
+      "type": "shell",
+      "command": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [".\\node_modules\\expo\\bin\\cli", "start", "--tunnel", "--clear"],
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Expo: Open Android",
+      "type": "shell",
+      "command": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [".\\node_modules\\expo\\bin\\cli", "start", "--android"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Expo: Open Web",
+      "type": "shell",
+      "command": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [".\\node_modules\\expo\\bin\\cli", "start", "--web"],
+      "problemMatcher": []
+    }
+  ]
+}
